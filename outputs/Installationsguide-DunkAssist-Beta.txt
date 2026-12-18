@@ -1,0 +1,24 @@
+DunkAssist Beta 0.2.0 (build 2)
+
+Installera
+1. Öppna DunkAssist-Beta-0.2.0.dmg.
+2. Dra DunkAssist.app till mappen Applications.
+3. Öppna appen från Applications. Vid första starten och efter en uppdatering visas Systemkontroll med status, felkoder och åtgärder.
+
+Systemkrav och komponenter
+- macOS 15 eller senare.
+- DunkAssist är en native-app och har inga externa bibliotek eller runtime-paket att installera. ScreenCaptureKit, Vision, AppKit och Core Graphics tillhandahålls av macOS och ingår i systemet.
+- Systemkontrollen visar DA-000 (ramverk), DA-001 (macOS-version), DA-101 (Skärminspelning) och DA-201 (Hjälpmedel/inmatning). Välj "Begär alla nödvändiga behörigheter nu" för att konfigurera behörigheterna, eller öppna motsvarande Integritet och säkerhet-panel.
+- Efter att Skärminspelning aktiverats kan det krävas att DunkAssist startas om.
+
+Makro
+- Egg Test 1 följer med som sparat makro. På en ny installation läggs det till automatiskt under Öppna i Makrobyggaren.
+- En separat JSON-export av makrot finns bredvid appen på DMG:n.
+
+Avinstallera
+- Välj DunkAssist > Installation och avinstallation (menyknappen i sidhuvudet) i appen.
+- Eller kör Avinstallera-DunkAssist.command från DMG:n.
+- Avinstallationen kan behålla dina sparade makron eller ta bort appens lokala inställningar och makron.
+
+GitHub/Gatekeeper
+Den här betan är ad hoc-signerad och inte Apple-notariserad. Vid nedladdning kan macOS visa Gatekeeper-varning. Kontroll-klicka appen och välj Öppna för att bekräfta första starten. En Developer ID-signatur och notarisation kräver utvecklarcertifikat.
